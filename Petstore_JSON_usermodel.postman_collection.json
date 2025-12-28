@@ -1,0 +1,111 @@
+{
+	"info": {
+		"_postman_id": "bc2b9b77-4b20-40f9-ae67-0d46352b1d04",
+		"name": "Petstore_JSON_usermodel",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "51032594",
+		"_collection_link": "https://rahulaensetty-3058614.postman.co/workspace/c96fa8b0-8460-4136-8722-e0140bdf6ff4/collection/51032594-bc2b9b77-4b20-40f9-ae67-0d46352b1d04?action=share&source=collection_link&creator=51032594"
+	},
+	"item": [
+		{
+			"name": "https://petstore.swagger.io/v2/user/createWithList",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "accept",
+						"value": "application/json"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "[\r\n  {\r\n    \"id\": 0,\r\n    \"username\": \"Rahulaensetty\",\r\n    \"firstName\": \"Rahul\",\r\n    \"lastName\": \"Aensetty\",\r\n    \"email\": \"rahul@gmail.com\",\r\n    \"password\": \"12345666\",\r\n    \"phone\": \"999999999\",\r\n    \"userStatus\": 1\r\n  }\r\n]",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "https://petstore.swagger.io/v2/user/createWithList",
+				"description": "Generated from cURL: curl -X 'POST' \\\r\n  'https://petstore.swagger.io/v2/user/createWithList' \\\r\n  -H 'accept: application/json' \\\r\n  -H 'Content-Type: application/json' \\\r\n  -d '[\r\n  {\r\n    \"id\": 0,\r\n    \"username\": \"Rahulaensetty\",\r\n    \"firstName\": \"Rahul\",\r\n    \"lastName\": \"Aensetty\",\r\n    \"email\": \"rahul@gmail.com\",\r\n    \"password\": \"12345666\",\r\n    \"phone\": \"999999999\",\r\n    \"userStatus\": 1\r\n  }\r\n]'"
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "https://petstore.swagger.io/v2/user/Rahulaensetty"
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\"id\":0,\"username\":\"Rahulaensettyyy\",\"firstName\":\"Rahul\",\"lastName\":\"Aensetty\",\"email\":\"rahul@gmail.com\",\"password\":\"rahul@test\",\"phone\":\"888888888\",\"userStatus\":1}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "https://petstore.swagger.io/v2/user/Rahulaensettyyy"
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\"id\":0,\"username\":\"Rahulaensettyyy\",\"firstName\":\"Rahul\",\"lastName\":\"Aensetty\",\"email\":\"rahul@gmail.com\",\"password\":\"rahul@test\",\"phone\":\"888888888\",\"userStatus\":1}"
+				},
+				"url": "https://petstore.swagger.io/v2/user/Rahulaensettyyy"
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\"id\":0,\"username\":\"Rahulaensettyyy\",\"firstName\":\"Rahul\",\"lastName\":\"Aensetty\",\"email\":\"rahul@gmail.com\",\"password\":\"rahul@test\",\"phone\":\"888888888\",\"userStatus\":1}"
+				},
+				"url": "https://petstore.swagger.io/v2/user/Rahulaensettyyy"
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\"id\":0,\"username\":\"Rahulaensettyyy\",\"firstName\":\"Rahul\",\"lastName\":\"Aensetty\",\"email\":\"rahul@gmail.com\",\"password\":\"rahul@test\",\"phone\":\"888888888\",\"userStatus\":1}"
+				},
+				"url": "https://petstore.swagger.io/v2/user/Rahulaensettyyy"
+			},
+			"response": []
+		}
+	]
+}
